@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ab App Studio — Legal &amp; Privacy</title>
+  <meta name="description" content="Official privacy policies and account &amp; data deletion instructions for Android apps published by Ab App Studio.">
+  <style>
+    :root {
+      --bg: #f4f4f0;
+      --card: #ffffff;
+      --card-elevated: #fafaf7;
+      --text: #16161a;
+      --muted: #5a5a62;
+      --border: #dcdcd8;
+      --accent: #d62839;
+      --accent-soft: rgba(214, 40, 57, 0.08);
+      --radius: 14px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0c0f;
+        --card: #15151a;
+        --card-elevated: #1c1c23;
+        --text: #f4f4f6;
+        --muted: #a1a1aa;
+        --border: #26262f;
+        --accent: #e63946;
+        --accent-soft: rgba(230, 57, 70, 0.14);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    header {
+      margin-bottom: 28px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+
+    .app-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .app-title {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .pkg {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .link-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    @media (min-width: 560px) {
+      .link-list {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .link-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--card-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .link-card:hover,
+    .link-card:focus-visible {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+      outline: none;
+    }
+
+    .link-card strong {
+      display: block;
+      font-size: 1rem;
+      margin-bottom: 4px;
+      color: var(--accent);
+    }
+
+    .link-card span {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="eyebrow">Ab App Studio</span>
+      <h1>Legal &amp; Privacy Hub</h1>
+      <p class="subtitle">Official privacy documentation and account &amp; data deletion instructions for Android applications published by Ab App Studio.</p>
+    </header>
+
+    <section class="card" aria-labelledby="tadren-heading">
+      <div class="app-meta">
+        <h2 class="app-title" id="tadren-heading">Tadren: Fuel &amp; Mileage Tracker</h2>
+        <span class="pkg">com.fuellogger.app</span>
+      </div>
+      <p style="margin: 0; color: var(--muted); font-size: 0.95rem;">
+        Precision vehicle fuel, mileage cycle, trip accounting, maintenance, and glovebox document tracker for Android.
+      </p>
+      <div class="link-list">
+        <a class="link-card" href="./tadren/privacy-policy/">
+          <strong>Privacy Policy &rarr;</strong>
+          <span>Learn what data we collect, how it is protected, and your privacy rights.</span>
+        </a>
+        <a class="link-card" href="./tadren/delete-account/">
+          <strong>Account &amp; Data Deletion &rarr;</strong>
+          <span>Instructions to permanently delete your Tadren account and associated data.</span>
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      <p style="margin: 0 0 6px;">
+        <strong>Developer:</strong> Ab App Studio (Arun Baalaji) &bull;
+        <strong>Support:</strong> <a href="mailto:arunbaalajiabs@gmail.com">arunbaalajiabs@gmail.com</a>
+      </p>
+      <p style="margin: 0;">&copy; 2026 Ab App Studio. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
